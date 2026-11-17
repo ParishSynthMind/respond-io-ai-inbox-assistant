@@ -1,0 +1,11 @@
+Daily summary for Oasis Dental Clinic
+
+Messages received            8
+Answered by AI (sent)        4
+Drafts waiting for approval  0
+Handed to a person           3
+Opt-outs                     1
+Lead fields written          3
+Prompt-injection attempts    1
+Duplicate webhooks ignored   0
+Errors                       0

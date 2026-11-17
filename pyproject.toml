@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "respond-io-ai-inbox-assistant"
+version = "0.1.0"
+description = "AI assistant for the respond.io inbox: signed webhooks, Claude answers from a knowledge base with citations in English and Arabic, hands over to a person on risk words, human approval by default."
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["anthropic>=2.9,<3", "fastapi>=0.110", "httpx>=0.27", "PyYAML>=6.0", "uvicorn>=0.29"]
+
+[project.scripts]
+rio-assistant = "rio_assistant.cli:main"
+
+[tool.setuptools]
+packages = ["rio_assistant"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E501", "E731"]

@@ -1,0 +1,25 @@
+# respond.io AI inbox assistant settings. No secrets here: the access token,
+# webhook signing key and Anthropic key come from the environment.
+business_name: Oasis Dental Clinic
+model: claude-haiku-5-5        # one line to change the model (playbook rule B10)
+approval_mode: true            # a person approves every AI reply before it is sent
+kill_switch: false             # true = no AI calls and no outbound messages at all
+min_confidence: 0.7
+history_messages: 10
+max_ai_calls_per_day: 500      # spend cap in code, on top of the Anthropic workspace limit
+handover_assignee: null        # respond.io user id or email to assign handovers to
+handover_tag: ai-handover
+ai_tag: ai-answered
+opt_out_tag: opted-out
+channel_id: null               # null = reply on the channel the contact last used
+lifecycle_on_lead: null        # e.g. "New Lead" to move contacts that shared lead details
+lead_fields: [company, budget, timeline, interest]
+closing_category: General Inquiry
+knowledge_base_dir: knowledge_base
+db_path: data/assistant.db
+business_hours:
+  timezone: Asia/Dubai
+  days: [0, 1, 2, 3, 4, 5]     # Monday=0 ... Saturday=5
+  start: "09:00"
+  end: "20:00"
+after_hours_message: "Thanks for your message. The clinic is closed now; our team replies from 9am to 8pm (Gulf time), Monday to Saturday."
