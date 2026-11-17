@@ -1,5 +1,7 @@
 # Portfolio listing: respond.io AI Inbox Assistant
 
+**Status: POSTED 17 Nov 2026** on Upwork (project "Respond IO AI Inbox Assistant: Claude Answers in English and Arabic"), PeoplePerHour (tile 8198701), LinkedIn (Featured + skills respond.io, Chatbot Development) and GitHub. Log: portfolio-builds-2026-11/POSTING-LOG-21.md.
+
 Repo: https://github.com/ParishSynthMind/respond-io-ai-inbox-assistant
 Thumbnail (4:3): `media/thumbnail-4x3.png`. Extra images: `media/live-inbox-B.png`, `media/live-inbox-A.png`, `media/live-visitor-chat.png`.
 
